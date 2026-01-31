@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DREAM SACCOS LTD - Empowering Your Financial Future in Ethiopia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>DREAM SACCOS</h2>
+                    <span>LTD</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#membership" class="nav-link">Membership Info</a></li>
+                    <li><a href="#calculator" class="nav-link">Loan Calculator</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="join-btn">Join Now</button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Empowering Your Financial Future in Ethiopia</h1>
+            <p>Join thousands of members who trust DREAM SACCOS for their savings, loans, and financial growth</p>
+            <button class="cta-btn">Become a Member</button>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About DREAM SACCOS</h2>
+                <p>Building stronger communities through financial empowerment</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Mission</h3>
+                    <p>DREAM SACCOS LTD is committed to supporting local development and promoting financial independence across Ethiopia. We provide accessible financial services that help our members achieve their dreams and build a prosperous future for their families and communities.</p>
+                    <p>Since our establishment, we have been dedicated to fostering economic growth through cooperative principles, ensuring that every member has access to fair and transparent financial services.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h4>5,000+</h4>
+                        <p>Active Members</p>
+                    </div>
+                    <div class="stat">
+                        <h4>50M+</h4>
+                        <p>ETB in Loans</p>
+                    </div>
+                    <div class="stat">
+                        <h4>15+</h4>
+                        <p>Years of Service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive financial solutions tailored for your needs</p>
+            </div>
+            <div class="services-grid">
+                <!-- Savings Services -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Savings Accounts</h3>
+                    <ul>
+                        <li>Voluntary Savings - Flexible deposits and withdrawals</li>
+                        <li>Fixed Deposits - Higher returns for long-term savings</li>
+                        <li>Child Savings - Secure your child's future</li>
+                    </ul>
+                    <p class="service-benefit">Earn competitive dividends on all savings</p>
+                </div>
+
+                <!-- Loan Services -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Loan Services</h3>
+                    <ul>
+                        <li>Business Loans - Grow your enterprise</li>
+                        <li>Emergency Loans - Quick access to funds</li>
+                        <li>Housing & Car Loans - Achieve your dreams</li>
+                    </ul>
+                    <p class="service-benefit">Competitive interest rates starting from 12%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loan Calculator Section -->
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <div class="section-header">
+                <h2>Loan Calculator</h2>
+                <p>Calculate your monthly repayments and plan your finances</p>
+            </div>
+            <div class="calculator-container">
+                <form class="calculator-form">
+                    <div class="form-group">
+                        <label for="loanAmount">Loan Amount (ETB)</label>
+                        <input type="number" id="loanAmount" placeholder="Enter loan amount" min="1000" step="100">
+                    </div>
+                    <div class="form-group">
+                        <label for="interestRate">Interest Rate (%)</label>
+                        <input type="number" id="interestRate" placeholder="Enter interest rate" min="1" max="30" step="0.1">
+                    </div>
+                    <div class="form-group">
+                        <label for="duration">Duration (Months)</label>
+                        <input type="number" id="duration" placeholder="Enter duration" min="1" max="120">
+                    </div>
+                    <button type="button" class="calculate-btn" onclick="calculateLoan()">Calculate</button>
+                </form>
+                <div class="calculator-results">
+                    <div class="result-item">
+                        <h4>Monthly Repayment</h4>
+                        <p id="monthlyPayment">ETB 0</p>
+                    </div>
+                    <div class="result-item">
+                        <h4>Total Interest</h4>
+                        <p id="totalInterest">ETB 0</p>
+                    </div>
+                    <div class="result-item">
+                        <h4>Total Amount</h4>
+                        <p id="totalAmount">ETB 0</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="membership" class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose DREAM SACCOS?</h2>
+                <p>Experience the benefits of cooperative banking</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3>Low Interest Rates</h3>
+                    <p>Competitive rates starting from 12% annually, making loans affordable for all members</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Fast Processing</h3>
+                    <p>Quick loan approval process with minimal documentation and same-day disbursement</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Dividend Payments</h3>
+                    <p>Annual dividends paid to members based on their savings and participation in the cooperative</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h3>DREAM SACCOS LTD</h3>
+                    </div>
+                    <p>Empowering financial futures across Ethiopia through cooperative banking and community development.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Information</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Bole Sub-city, Addis Ababa, Ethiopia</p>
+                        <p><i class="fas fa-phone"></i> +251 11 123 4567</p>
+                        <p><i class="fas fa-envelope"></i> info@dreamsaccos.et</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#membership">Membership</a></li>
+                        <li><a href="#calculator">Loan Calculator</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dream SACCOS Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
